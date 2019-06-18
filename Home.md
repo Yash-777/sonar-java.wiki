@@ -30,5 +30,9 @@ First [Analysis of a Java Project](https://docs.sonarqube.org/display/PLUG/Sonar
 
  * **[`squid:S1126`](https://sbforge.org/sonar/coding_rules#rule_key=squid%3AS1126)** - ***Return boolean expressions instead of boolean literal***
  * Inappropriate "Collection" calls should not be made (squid:[S2175](https://sbforge.org/sonar/coding_rules#rule_key=squid%3AS2175)) <br />
-   SonarJava - Fix Version: 4.12 - S2175 Partial semantic with type inference can trigger false.
+   SonarJava - Fix Version: 4.12 - Partial semantic with type inference can trigger false.
  <sup>[jira](https://jira.sonarsource.com/browse/SONARJAVA-2393), [Stack](https://stackoverflow.com/q/55812657/5081877)
+
+> To Skip the Sonar Rules: <sup>[stack](https://stackoverflow.com/a/39109612/5081877)</sup>
+ * For method level use annotation **`@SuppressWarnings("squid:S2175")`** with the rule id.
+ * For a specific Line use comment **`//NOSONAR`** to ignore the error.
